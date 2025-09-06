@@ -1,0 +1,14 @@
+C:\ЮнгманПР31\yungmanВводнаяПР\yungmanВводнаяПР\bin\Debug\net8.0\yungmanВводнаяПР.exe
+C:\ЮнгманПР31\yungmanВводнаяПР\yungmanВводнаяПР\bin\Debug\net8.0\yungmanВводнаяПР.deps.json
+C:\ЮнгманПР31\yungmanВводнаяПР\yungmanВводнаяПР\bin\Debug\net8.0\yungmanВводнаяПР.runtimeconfig.json
+C:\ЮнгманПР31\yungmanВводнаяПР\yungmanВводнаяПР\bin\Debug\net8.0\yungmanВводнаяПР.dll
+C:\ЮнгманПР31\yungmanВводнаяПР\yungmanВводнаяПР\bin\Debug\net8.0\yungmanВводнаяПР.pdb
+C:\ЮнгманПР31\yungmanВводнаяПР\yungmanВводнаяПР\obj\Debug\net8.0\yungmanВводнаяПР.GeneratedMSBuildEditorConfig.editorconfig
+C:\ЮнгманПР31\yungmanВводнаяПР\yungmanВводнаяПР\obj\Debug\net8.0\yungmanВводнаяПР.AssemblyInfoInputs.cache
+C:\ЮнгманПР31\yungmanВводнаяПР\yungmanВводнаяПР\obj\Debug\net8.0\yungmanВводнаяПР.AssemblyInfo.cs
+C:\ЮнгманПР31\yungmanВводнаяПР\yungmanВводнаяПР\obj\Debug\net8.0\yungmanВводнаяПР.csproj.CoreCompileInputs.cache
+C:\ЮнгманПР31\yungmanВводнаяПР\yungmanВводнаяПР\obj\Debug\net8.0\yungmanВводнаяПР.dll
+C:\ЮнгманПР31\yungmanВводнаяПР\yungmanВводнаяПР\obj\Debug\net8.0\refint\yungmanВводнаяПР.dll
+C:\ЮнгманПР31\yungmanВводнаяПР\yungmanВводнаяПР\obj\Debug\net8.0\yungmanВводнаяПР.pdb
+C:\ЮнгманПР31\yungmanВводнаяПР\yungmanВводнаяПР\obj\Debug\net8.0\yungmanВводнаяПР.genruntimeconfig.cache
+C:\ЮнгманПР31\yungmanВводнаяПР\yungmanВводнаяПР\obj\Debug\net8.0\ref\yungmanВводнаяПР.dll
